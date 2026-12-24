@@ -12,7 +12,7 @@ Github dedicado a fazer qualquer coisa que vier a mente 👍
 
 <img align="right" alt="" height="300px" src="./src/fishing.gif">
 
-<h3>My Stack ~</h3>
+<h3>My Stack</h3>
 
 <p>mago davy </p>
 
