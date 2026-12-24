@@ -10,9 +10,9 @@ Github dedicado a fazer qualquer coisa que vier a mente 👍
 
 #
 
-<img align="right" alt="" height="190px" src="./src/edgerunners.gif">
+<img align="right" alt="" height="190px" src="./src/fishing.gif">
 
-<h3 align="left">Connect with me!</h3>
+
  
 
 
