@@ -10,7 +10,7 @@ Github dedicado a fazer qualquer coisa que vier a mente 👍
 
 #
 
-<img align="right" alt="" height="300px" src="./src/fishing.gif">
+<img align="right" alt="" height="300px" src="./src/fishing.gif" style="border-radius: 15px;">
 
 
  
